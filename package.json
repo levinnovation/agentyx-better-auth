@@ -4,7 +4,7 @@
   "description": "Per-tenant Better Auth federation service (Fastify)",
   "main": "dist/server.js",
   "scripts": {
-    "build": "mkdir -p dist && echo 'exports.x=1;' > dist/server.js && echo build-ok",
+    "build": "tsc",
     "start": "node dist/server.js",
     "dev": "ts-node src/server.ts",
     "generate": "npx @better-auth/cli generate"
